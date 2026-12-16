@@ -25,7 +25,7 @@ A lightweight, native **Google Antigravity Desktop** plugin (`plugin.json` + `si
 ### 方式一：通过 Antigravity CLI 安装（推荐）
 
 ```powershell
-git clone https://github.com/<your-username>/antigravity-quota-rings.git
+git clone https://github.com/piiiiiix/antigravity-quota-rings.git
 agy plugin validate --strict .\antigravity-quota-rings
 agy plugin install .\antigravity-quota-rings
 agy plugin enable antigravity-quota-rings

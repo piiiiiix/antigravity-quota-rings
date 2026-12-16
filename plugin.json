@@ -3,5 +3,11 @@
   "displayName": "模型用量双环 / Quota Rings",
   "description": "在 Antigravity 桌面端左侧栏「设置」上方常驻显示 Gemini 主池与第三方池（Claude）的 GPT 风格双弧圆环用量指示器：悬停看剩余百分比，点击看详情卡片，悬停限额行看中文重置倒计时。",
   "version": "1.0.0",
-  "logo": "assets/logo.svg"
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "piiiiiix",
+    "url": "https://github.com/piiiiiix"
+  },
+  "homepage": "https://github.com/piiiiiix/antigravity-quota-rings",
+  "repository": "https://github.com/piiiiiix/antigravity-quota-rings"
 }
