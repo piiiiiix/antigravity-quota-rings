@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-quota-rings",
+  "version": "1.0.0",
+  "description": "ChatGPT/Codex-style dual-arc model quota rings plugin for Google Antigravity Desktop.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "check": "node --check sidecars/quota-rings/main.mjs && node --check sidecars/quota-rings/widget-runtime.js"
+  }
+}

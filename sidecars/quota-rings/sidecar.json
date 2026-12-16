@@ -1,0 +1,8 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "模型用量双环 / Quota Rings",
+  "description": "在 Antigravity 桌面端左侧栏「设置」上方显示 Gemini 主池与第三方池（Claude）双弧圆环配额指示器。",
+  "has_web_ui": false
+}
